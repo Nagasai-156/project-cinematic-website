@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST http://localhost:4100/api/generate -H \"Content-Type: application/json\" -d '{\"\"\"\"prompt\"\"\"\":\"\"\"\"cyberpunk hacker collective website with glitch effects and neon terminal aesthetic\"\"\"\"}' --no-buffer)",
+      "Bash(while IFS= read -r line)",
+      "Bash(do echo:*)"
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "title": "Lumina Creative Studio",
+    "description": "Award-winning design and film studio"
+  },
+  "theme": {
+    "colors": {
+      "bg": "#0a0a0f",
+      "surface": "#12121a",
+      "text": "#f0f0f5",
+      "muted": "#6b7280",
+      "accent": "#7c3aed",
+      "accentAlt": "#06b6d4"
+    },
+    "fonts": {
+      "heading": "Playfair Display",
+      "body": "Inter"
+    },
+    "radius": "0",
+    "style": "elegant"
+  },
+  "pages": [
+    {
+      "id": "main",
+      "path": "/",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "badge": "Award-Winning Studio",
+          "heading": "We Craft Visual Masterpieces",
+          "subheading": "Lumina is a creative studio where film meets design. We build immersive digital experiences that captivate audiences worldwide.",
+          "buttons": [
+            { "text": "View Our Work", "href": "#work", "variant": "primary" },
+            { "text": "Contact Us", "href": "#contact", "variant": "ghost" }
+          ],
+          "layout": "center",
+          "frameEffect": {
+            "playback": "scroll-forward",
+            "display": "fullscreen",
+            "filter": "zoom-in",
+            "speed": 1
+          },
+          "transition": "fade"
+        },
+        {
+          "id": "stats",
+          "type": "stats",
+          "heading": "By the Numbers",
+          "items": [
+            { "value": "150+", "label": "Projects Delivered" },
+            { "value": "12", "label": "Years of Excellence" },
+            { "value": "98%", "label": "Client Satisfaction" },
+            { "value": "35+", "label": "Awards Won" }
+          ],
+          "layout": "center",
+          "frameEffect": {
+            "playback": "freeze",
+            "display": "fade-to-solid",
+            "filter": "none",
+            "speed": 1
+          },
+          "transition": "fade"
+        },
+        {
+          "id": "features",
+          "type": "features",
+          "heading": "What We Do",
+          "subheading": "From concept to delivery, we bring your vision to life with cutting-edge technology and creative excellence.",
+          "items": [
+            { "icon": "\u25C6", "title": "Film Production", "description": "Cinematic storytelling with Hollywood-grade production values and global distribution." },
+            { "icon": "\u25B2", "title": "Brand Design", "description": "Visual identity systems that command attention and build lasting brand equity." },
+            { "icon": "\u25CB", "title": "Digital Experiences", "description": "Interactive web experiences that push the boundaries of what's possible online." }
+          ],
+          "columns": 3,
+          "layout": "center",
+          "frameEffect": {
+            "playback": "freeze",
+            "display": "split-right",
+            "filter": "progressive-blur",
+            "speed": 1
+          },
+          "transition": "fade"
+        },
+        {
+          "id": "testimonial",
+          "type": "testimonial",
+          "heading": "Client Voices",
+          "quotes": [
+            { "text": "Lumina transformed our brand into something truly extraordinary. Their attention to detail is unmatched.", "author": "Sarah Chen", "role": "CEO, TechVision" },
+            { "text": "Working with Lumina was a revelation. They don't just build websites\u2014they craft experiences.", "author": "Marcus Rivera", "role": "Creative Director, Atlas" }
+          ],
+          "layout": "cards",
+          "frameEffect": {
+            "playback": "ping-pong",
+            "display": "letterbox",
+            "filter": "color-shift",
+            "speed": 0.8
+          },
+          "transition": "blur"
+        },
+        {
+          "id": "cta",
+          "type": "cta",
+          "heading": "Ready to Create Something Extraordinary?",
+          "subheading": "Let's collaborate on your next project and build something the world hasn't seen yet.",
+          "button": { "text": "Start a Project", "href": "#contact" },
+          "layout": "center",
+          "frameEffect": {
+            "playback": "speed-ramp",
+            "display": "fullscreen",
+            "filter": "none",
+            "speed": 1.2
+          },
+          "transition": "fade"
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "brand": "Lumina",
+          "tagline": "Crafting visual masterpieces since 2012",
+          "links": [
+            { "label": "Work", "href": "#work" },
+            { "label": "About", "href": "#about" },
+            { "label": "Contact", "href": "#contact" }
+          ],
+          "socials": [
+            { "platform": "Twitter", "href": "#" },
+            { "platform": "Instagram", "href": "#" },
+            { "platform": "Dribbble", "href": "#" }
+          ],
+          "copyright": "\u00A9 2026 Lumina Creative Studio. All rights reserved.",
+          "frameEffect": {
+            "playback": "none",
+            "display": "fullscreen",
+            "filter": "none",
+            "speed": 1
+          },
+          "transition": "fade"
+        }
+      ]
+    }
+  ],
+  "frames": {
+    "totalFrames": 240,
+    "format": "jpg",
+    "basePath": "frames/"
+  },
+  "webgl": {
+    "particles": { "count": 80, "color": "#7c3aed", "size": 2, "speed": 0.5, "opacity": 0.6 },
+    "bloom": { "enabled": true, "intensity": 0.4 },
+    "vignette": { "enabled": true, "darkness": 0.5 },
+    "grain": { "enabled": false, "opacity": 0.03 }
+  }
+}
